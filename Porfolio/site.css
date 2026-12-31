@@ -41,3 +41,8 @@ main{background:radial-gradient(ellipse 70% 440px at 90% 25vh,var(--glow),transp
 @media(max-width:520px){dialog{padding:20px}.cvDownload{padding:13px;gap:6px}.cvDownload b{font-size:1rem}.cvDownload small{font-size:.82rem}}
 
 
+
+/* Keep the supplied logo and storefront fully visible. */
+.cover img[src$="/pillpilot.jpg"]{object-fit:contain;background:#0078f5}
+.cover img[src$="/clothing.jpg"]{object-fit:contain;background:#000}
+.project:hover .cover img[src$="/clothing.jpg"]{transform:scale(1.025)}
